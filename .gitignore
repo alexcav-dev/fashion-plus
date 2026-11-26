@@ -1,0 +1,49 @@
+# ─────────────────────────────────────────────
+# Fashion+ — .gitignore
+# Projeto: HTML5 / CSS3 / JavaScript / JSON (sem frameworks)
+# ─────────────────────────────────────────────
+
+# Sistema operacional
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*~
+*.swp
+*.swo
+
+# Logs e arquivos temporários
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.bak
+
+# Dependências (caso futuramente se use Node para ferramentas)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
+!.env.example
+
+# Artefatos de build / distribuição
+dist/
+build/
+.cache/
+
+# Arquivos de apresentação / materiais pesados (manter fora do repositório)
+*.pptx
+*.pdf

@@ -6,8 +6,10 @@
     C1: {
       selections: {
         "cliente-a": {
-          title: "Complementos para você",
-          description: "Peças selecionadas para completar sua primeira compra.",
+          eyebrow: "Continuidade do seu estilo",
+          title: "Sua primeira escolha, com novas possibilidades.",
+          description: "Selecionamos complementos que conversam com a compra que iniciou essa jornada, para você experimentar novas combinações no seu ritmo.",
+          note: "Peças que se conectam à sua primeira escolha.",
           productIds: ["fem-jaqueta-utility", "cal-tenis-minimalista", "aces-bolsa-cross"]
         }
       }
@@ -15,8 +17,10 @@
     C2: {
       selections: {
         "cliente-a": {
-          title: "Sua curadoria Fashion+",
-          description: "Peças versáteis, neutras e casuais escolhidas para você.",
+          eyebrow: "Curadoria para você",
+          title: "Uma curadoria que combina com o seu jeito.",
+          description: "Peças versáteis e neutras, escolhidas para se combinar com leveza e acompanhar diferentes momentos do seu dia.",
+          note: "Versatilidade para combinar do seu jeito.",
           productIds: ["fem-tricot-texturizado", "fem-camisa-linho", "fem-calca-jeans"]
         }
       }
@@ -24,8 +28,10 @@
     C3: {
       selections: {
         "cliente-a": {
-          title: "Novidades da linha esportiva",
-          description: "Novidades selecionadas para acompanhar seu interesse por esporte.",
+          eyebrow: "Novidades esportivas",
+          title: "Novidades para acompanhar seu próximo movimento.",
+          description: "Uma seleção esportiva com novidades para a sua rotina. Explore com calma e descubra o que combina com o seu próximo movimento.",
+          note: "Inspiração esportiva, no seu tempo.",
           productIds: ["fem-top-performance", "fem-legging-move", "cal-tenis-treino"],
           noveltyOnly: true,
           interestTypes: ["Top", "Legging", "Tênis"]
@@ -53,8 +59,10 @@
     return {
       campaignId: campaignId,
       selectionKey: selectionKey,
+      eyebrow: selection.eyebrow,
       title: selection.title,
       description: selection.description,
+      note: selection.note,
       products: products
     };
   }
@@ -129,8 +137,13 @@
   }
 
   document.title = context.title + " — Fashion+";
+  document.getElementById("campaign-content").setAttribute("data-campaign", context.campaignId);
+  document.getElementById("campaign-eyebrow").textContent = context.eyebrow;
   document.getElementById("campaign-title").textContent = context.title;
   document.getElementById("campaign-description").textContent = context.description;
+  document.getElementById("campaign-note").textContent = context.note;
+  document.getElementById("campaign-product-count").textContent = context.products.length +
+    (context.products.length === 1 ? " peça selecionada" : " peças selecionadas");
   grid.innerHTML = context.products.map(function (product) { return cardHTML(product, context); }).join("");
   content.hidden = false;
   if (window.FashionFav) window.FashionFav.syncHearts();

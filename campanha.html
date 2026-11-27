@@ -6,6 +6,7 @@
   <meta name="description" content="Seleção personalizada de produtos Fashion+ para uma campanha contextual." />
   <title>Seleção para você — Fashion+</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/campanhas.css" />
 </head>
 <body>
   <!-- ============================= HEADER / NAVEGAÇÃO (reutilizado) ============================= -->
@@ -115,15 +116,39 @@
   </div>
 
   <!-- Seleção contextual acessada pelos links das peças de campanha. -->
-  <main class="category-page">
-    <div class="category-page__inner">
-      <section id="campaign-content" hidden>
-        <header class="category-head">
-          <p class="category-head__eyebrow" id="campaign-eyebrow">Seleção personalizada</p>
-          <h1 class="category-head__title" id="campaign-title"></h1>
-          <p class="category-head__desc" id="campaign-description"></p>
+  <main class="category-page campaign-page">
+    <div class="category-page__inner campaign-page__inner">
+      <section class="campaign-experience" id="campaign-content" hidden>
+        <header class="campaign-opener">
+          <div class="campaign-opener__copy">
+            <p class="category-head__eyebrow" id="campaign-eyebrow">Uma seleção Fashion+</p>
+            <h1 class="campaign-opener__title" id="campaign-title"></h1>
+            <p class="campaign-opener__description" id="campaign-description"></p>
+          </div>
+          <aside class="campaign-note" aria-label="Nota da curadoria">
+            <span class="campaign-note__brand" aria-hidden="true">F<span>+</span></span>
+            <p class="campaign-note__eyebrow" id="campaign-note-eyebrow">Feita para você</p>
+            <p class="campaign-note__text" id="campaign-note"></p>
+          </aside>
         </header>
+
+        <div class="campaign-selection-head">
+          <div>
+            <p class="campaign-selection-head__eyebrow">Escolhas Fashion+</p>
+            <h2 class="campaign-selection-head__title">Uma seleção para descobrir no seu tempo</h2>
+          </div>
+          <p class="campaign-selection-head__count" id="campaign-product-count"></p>
+        </div>
+
         <ul class="product-grid catalog-grid" id="campaign-grid" aria-label="Produtos selecionados para esta campanha"></ul>
+
+        <section class="campaign-closing" aria-labelledby="campaign-closing-title">
+          <p class="campaign-closing__eyebrow">Fashion+ para você</p>
+          <h2 class="campaign-closing__title" id="campaign-closing-title">Sua próxima combinação começa quando você quiser.</h2>
+          <p class="campaign-closing__copy">Gostou da nossa seleção? Explore também outras peças e descubra novas combinações na Fashion+.</p>
+          <a class="btn-solid campaign-closing__cta" href="index.html#feminino">Ver mais produtos na loja</a>
+          <p class="campaign-closing__farewell">Esperamos que você tenha uma ótima experiência com a Fashion+.</p>
+        </section>
       </section>
       <div class="catalog-empty" id="campaign-error" role="status" hidden>
         Esta seleção não está disponível. <a href="index.html">Voltar para a loja</a>.

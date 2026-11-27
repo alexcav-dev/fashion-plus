@@ -10,6 +10,7 @@
           title: "Sua primeira escolha, com novas possibilidades.",
           description: "Selecionamos complementos que conversam com a compra que iniciou essa jornada, para você experimentar novas combinações no seu ritmo.",
           note: "Peças que se conectam à sua primeira escolha.",
+          image: "assets/img/campaigns/c1-continuity.png",
           productIds: ["fem-jaqueta-utility", "cal-tenis-minimalista", "aces-bolsa-cross"]
         }
       }
@@ -21,6 +22,7 @@
           title: "Uma curadoria que combina com o seu jeito.",
           description: "Peças versáteis e neutras, escolhidas para se combinar com leveza e acompanhar diferentes momentos do seu dia.",
           note: "Versatilidade para combinar do seu jeito.",
+          image: "assets/img/campaigns/c2-curation.png",
           productIds: ["fem-tricot-texturizado", "fem-camisa-linho", "fem-calca-jeans"]
         }
       }
@@ -32,6 +34,7 @@
           title: "Novidades para acompanhar seu próximo movimento.",
           description: "Uma seleção esportiva com novidades para a sua rotina. Explore com calma e descubra o que combina com o seu próximo movimento.",
           note: "Inspiração esportiva, no seu tempo.",
+          image: "assets/img/campaigns/c3-rediscovery.png",
           productIds: ["fem-top-performance", "fem-legging-move", "cal-tenis-treino"],
           noveltyOnly: true,
           interestTypes: ["Top", "Legging", "Tênis"]
@@ -63,6 +66,7 @@
       title: selection.title,
       description: selection.description,
       note: selection.note,
+      image: selection.image,
       products: products
     };
   }
@@ -142,6 +146,7 @@
   document.getElementById("campaign-title").textContent = context.title;
   document.getElementById("campaign-description").textContent = context.description;
   document.getElementById("campaign-note").textContent = context.note;
+  document.getElementById("campaign-image").src = context.image;
   document.getElementById("campaign-product-count").textContent = context.products.length +
     (context.products.length === 1 ? " peça selecionada" : " peças selecionadas");
   grid.innerHTML = context.products.map(function (product) { return cardHTML(product, context); }).join("");

@@ -1,0 +1,71 @@
+Imagem ATUAL da Hero
+--------------------
+Arquivo: fashionplus-hero-background.png
+Fonte: fornecida pelo cliente/projeto (imagem limpa, sem texto embutido)
+Uso: fundo da Hero; a composição (painel, título, subtítulo, CTA) é construída em HTML/CSS.
+
+Imagem anterior da Hero (não mais utilizada)
+-------------------------------------------
+Arquivo: hero.jpg
+Fonte: Unsplash (https://unsplash.com)
+Licença: Unsplash License (uso gratuito, sem necessidade de atribuição; crédito incluído por boa prática)
+URL original: https://images.unsplash.com/photo-1483985988355-763728e1935b
+
+Uso restrito a este protótipo demonstrativo do Fashion+ (Bootcamp WPP Commerce).
+
+Imagens dos produtos (seção Novidades)
+--------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Uso restrito a este protótipo demonstrativo do Fashion+ (Bootcamp WPP Commerce).
+Recorte uniforme 4:5 (800x1000) aplicado via parâmetros da CDN.
+
+  vestido-longo.jpg        photo-1683106664187-812fe94e2199  (substituida: modelo negra, vestido midi roxo acetinado)
+  sobretudo-feminino.jpg   photo-1632149933606-fa45623682ee  (substituida: aparencia mais natural)
+  camisa-masculina.jpg     photo-1603252109303-2751441dd157
+  jaqueta-jeans.jpg        photo-1543076447-215ad9ba6923
+  tenis-branco.jpg         photo-1656164753657-8ff832063a71
+  bolsa-couro.jpg          photo-1605733513597-a8f8341084e6
+  oculos-sol.jpg           photo-1610136649349-0f646f318053
+
+Imagens dos produtos (seção Escolhas Fashion+)
+----------------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Recorte uniforme 4:5 (800x1000) aplicado via parâmetros da CDN.
+
+  sueter-tricot.jpg        photo-1574201635302-388dd92a4c3f
+  polo-piquet.jpg          photo-1625910513413-c23b8bb81cba
+  sandalia-salto.jpg       photo-1590099033615-be195f8d575c
+  relogio-minimal.jpg      photo-1523275335684-37898b6baf30
+  camisa-feminina.jpg      photo-1611235116156-0cbda6649efb
+  moletom-oversized.jpg    photo-1620799140188-3b2a02fd9a77
+  bota-couro.jpg           photo-1605812860427-4024433a70fd
+  chapeu-fedora.jpg        photo-1612965292639-cd322db5ff9e
+
+Imagens dos produtos (categoria Feminino)
+-----------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Recorte uniforme 4:5 (800x1000) via parâmetros da CDN. Reaproveita também
+vestido-longo, sobretudo-feminino, camisa-feminina, sueter-tricot.
+
+  vestido-verde.jpg        photo-1609357605129-26f69add5d6e
+  vestido-preto.jpg        photo-1594739033447-80ab21e24b4c  (substituida: enquadramento prioriza a peca)
+  blazer-alfaiataria.jpg   photo-1584273143981-41c073dfe8f8
+  blusa-azul.jpg           photo-1601327888681-2b4f248212ff
+  saia-midi.jpg            photo-1786641746094-d7f82c3c5ef8
+  calca-linho.jpg          photo-1789110520148-bb52ba37759b
+  cardiga-tricot.jpg       photo-1629821713984-e7b7aa53a845
+  macacao.jpg              photo-1495385794356-15371f348c31
+
+Imagens dos produtos (categoria Feminino — expansão para 20 itens)
+------------------------------------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Recorte uniforme 4:5 (800x1000) via parâmetros da CDN.
+
+  top-performance.jpg      photo-1593419528756-3cdfa1615b86
+  legging-move.jpg         photo-1789111161057
+  tricot-texturizado.jpg   photo-1587999882859
+  jaqueta-utility.jpg      photo-1617948053081
+  calca-jeans.jpg          photo-1714143136372
+  blusa-cetim.jpg          photo-1761117228880
+  camisa-estruturada.jpg   photo-1780566758622
+  vestido-caramelo.jpg     photo-1580476163041

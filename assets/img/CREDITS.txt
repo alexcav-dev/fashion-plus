@@ -69,3 +69,74 @@ Recorte uniforme 4:5 (800x1000) via parâmetros da CDN.
   blusa-cetim.jpg          photo-1761117228880
   camisa-estruturada.jpg   photo-1780566758622
   vestido-caramelo.jpg     photo-1580476163041
+
+Imagens dos produtos (categoria Masculino — 20 itens)
+-----------------------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Recorte uniforme 4:5 (800x1000) via parâmetros da CDN. Modelos variados
+(brancos e negros) e alguns shots de peça. Reaproveita 4 imagens já usadas nas
+vitrines: camisa-masculina, jaqueta-jeans, polo-piquet, moletom-oversized.
+
+  m-camiseta-branca.jpg    photo-1581655353564-df123a1eb820
+  m-camiseta-preta.jpg     photo-1778759335271-91d85dacaf96
+  m-camisa-xadrez.jpg      photo-1611312449412-6cefac5dc3e4
+  m-camisa-linho.jpg       photo-1740711152088-88a009e877bb
+  m-camisa-social.jpg      photo-1612541122840-bf7071c968a2
+  m-sueter.jpg             photo-1605980776566-0486c3ac7617
+  m-cardiga.jpg            photo-1623082574085-157d955f1d35
+  m-moletom-capuz.jpg      photo-1646197879190-78a962aab29b
+  m-bomber.jpg             photo-1591047139829-d91aecb6caea
+  m-jaqueta-couro.jpg      photo-1553640662-9ab20b8fa2ea
+  m-blazer.jpg             photo-1623880840102-7df0a9f3545b
+  m-sobretudo.jpg          photo-1669575903350-9a349b411810
+  m-calca-alfaiataria.jpg  photo-1584865288642-42078afe6942
+  m-chino.jpg              photo-1601561446301-fecc99036f4b
+  m-jeans.jpg              photo-1617114919297-3c8ddb01f599
+  m-bermuda.jpg            photo-1788345024839-e45c22b81463
+
+Imagens dos produtos (categoria Calçados — 20 itens)
+----------------------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Recorte uniforme 4:5 (800x1000) via parâmetros da CDN. Reaproveita 3 imagens já
+usadas nas vitrines: tenis-branco, bota-couro, sandalia-salto.
+
+  c-tenis-af1.jpg          photo-1600269452121-4f2416e55c28
+  c-tenis-preto.jpg        photo-1632497775901-50ba4637399f
+  c-tenis-treino.jpg       photo-1606107557195-0e29a4b5b4aa
+  c-tenis-cano-alto.jpg    photo-1512374382149-233c42b6a83b
+  c-tenis-retro.jpg        photo-1560769629-975ec94e6a86
+  c-chelsea.jpg            photo-1534233812932-59b8fa1b780c
+  c-coturno.jpg            photo-1511283402428-355853756676
+  c-bota-cano-alto.jpg     photo-1575425939273-46ecee6d6931
+  c-mocassim.jpg           photo-1616406432452-07bc5938759d
+  c-derby.jpg              photo-1668069226492-508742b03147
+  c-oxford.jpg             photo-1614253429340-98120bd6d753
+  c-scarpin-nude.jpg       photo-1535043934128-cf0b28d52f95
+  c-scarpin-preto.jpg      photo-1596703263926-eb0762ee17e4
+  c-sapatilha.jpg          photo-1682987228796-cdc66c167dcd
+  c-rasteira.jpg           photo-1618615098938-84fc29796e76
+  c-mule.jpg               photo-1785357693299-dd0cf5932b03
+  c-slide.jpg              photo-1622920799137-86c891159e44
+
+Imagens dos produtos (categoria Acessórios — 20 itens)
+------------------------------------------------------
+Fonte: Unsplash (https://unsplash.com) — Unsplash License (uso gratuito).
+Recorte uniforme 4:5 (800x1000) via parâmetros da CDN. Reaproveita 4 imagens já
+usadas nas vitrines: bolsa-couro, oculos-sol, relogio-minimal, chapeu-fedora.
+
+  a-bolsa-tote.jpg         photo-1624687943971-e86af76d57de
+  a-clutch.jpg             photo-1749294435694-ce3c586591e6
+  a-mochila.jpg            photo-1622560480654-d96214fdc887
+  a-carteira.jpg           photo-1627123424574-724758594e93
+  a-cinto.jpg              photo-1664286074176-5206ee5dc878
+  a-aviador.jpg            photo-1567473810954-507d59716c25
+  a-bone.jpg               photo-1588850561407-ed78c282e89b
+  a-relogio-couro.jpg      photo-1618215649872-6e3143a716ec
+  a-colar.jpg              photo-1722410180687-b05b50922362
+  a-brincos.jpg            photo-1651160670627-2896ddf7822f
+  a-anel.jpg               photo-1543294001-f7cd5d7fb516
+  a-pulseira.jpg           photo-1676291055501-286c48bb186f
+  a-lenco.jpg              photo-1606259458027-54d2a728b6ab
+  a-gravata.jpg            photo-1598033129183-c4f50c736f10
+  a-bolsa-cross.jpg        photo-1620786514684-ff35b5aae55e
+  a-luvas.jpg              photo-1617118602199-d3c05ae37ed8

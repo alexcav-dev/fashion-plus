@@ -29,6 +29,10 @@
   var params = new URLSearchParams(window.location.search);
   var id = params.get("id");
   var product = FASHION_PLUS_CATALOG.filter(function (p) { return p.id === id; })[0];
+  var campaignId = params.get("campaign");
+  var selectionKey = params.get("selection");
+  var campaignContext = window.FashionPlusCampaigns &&
+    window.FashionPlusCampaigns.resolve(campaignId, selectionKey);
 
   var layout = document.getElementById("pdp-layout");
   var notfound = document.getElementById("pdp-notfound");
@@ -36,6 +40,11 @@
   if (!product) {
     if (layout) layout.hidden = true;
     if (notfound) notfound.hidden = false;
+    var notfoundBack = document.querySelector(".pdp__notfound-back");
+    if (notfoundBack && campaignContext) {
+      notfoundBack.textContent = "Voltar à seleção";
+      notfoundBack.setAttribute("href", window.FashionPlusCampaigns.selectionUrl(campaignId, selectionKey));
+    }
     document.title = "Produto não encontrado — Fashion+";
     return;
   }
@@ -53,14 +62,20 @@
       },
       {
         title: "Composição e tecido",
-        body: "Informação demonstrativa. Tecido de toque confortável e caimento " +
-          "alinhado à proposta da peça. As especificações reais seriam exibidas aqui " +
-          "no catálogo final."
+        body: Array.isArray(p.sizes) && p.sizes.length
+          ? "Informação demonstrativa. Tecido de toque confortável e caimento " +
+            "alinhado à proposta da peça. As especificações reais seriam exibidas aqui " +
+            "no catálogo final."
+          : "Informação demonstrativa. Os materiais e as especificações reais seriam " +
+            "exibidos aqui no catálogo final."
       },
       {
         title: "Modelagem",
-        body: "Modelagem " + p.type.toLowerCase() + " de uso versátil. A referência de " +
-          "medidas está no guia de tamanhos acima para ajudar na escolha."
+        body: Array.isArray(p.sizes) && p.sizes.length
+          ? "Modelagem " + p.type.toLowerCase() + " de uso versátil. A referência de " +
+            "medidas está no guia de tamanhos acima para ajudar na escolha."
+          : "Modelo " + p.type.toLowerCase() + " de uso versátil, pensado para " +
+            "complementar diferentes estilos."
       },
       {
         title: "Cuidados com a peça",
@@ -75,6 +90,20 @@
 
   var crumb = document.getElementById("pdp-crumb");
   if (crumb) crumb.textContent = product.name;
+
+  // Breadcrumb da categoria (retorno à categoria correta do produto).
+  var catCrumb = document.querySelector(".pdp__crumbs a.pdp__crumb");
+  if (catCrumb) {
+    var CAT_PAGES = { "Feminino": "feminino.html", "Masculino": "masculino.html", "Calçados": "calcados.html", "Acessórios": "acessorios.html" };
+    var fromCampaign = campaignContext && window.FashionPlusCampaigns.containsProduct(campaignId, selectionKey, product.id);
+    if (fromCampaign) {
+      catCrumb.textContent = "Voltar à seleção";
+      catCrumb.setAttribute("href", window.FashionPlusCampaigns.selectionUrl(campaignId, selectionKey));
+    } else {
+      catCrumb.textContent = product.category || "Loja";
+      catCrumb.setAttribute("href", CAT_PAGES[product.category] || "index.html");
+    }
+  }
 
   var eyebrow = document.getElementById("pdp-eyebrow");
   if (eyebrow) eyebrow.textContent = product.category || "Feminino";
@@ -122,6 +151,34 @@
       '<div class="pdp__acc-panel" id="acc-panel-' + i + '"' + (open ? "" : " hidden") + '><p>' + esc(sec.body) + "</p></div>" +
       "</div>";
   }).join("");
+
+  // Calçados: adapta o bloco de tamanho para "Numeração" e troca o guia por uma
+  // tabela de numeração (comprimento do pé). Demais categorias ficam inalteradas.
+  if (product.category === "Calçados") {
+    var sizeLabelEl = document.querySelector("#pdp-size-block .pdp__block-label");
+    if (sizeLabelEl) sizeLabelEl.textContent = "Numeração";
+    var guideToggleEl = document.getElementById("pdp-guide-toggle");
+    if (guideToggleEl) guideToggleEl.textContent = "Guia de numeração";
+    if (sizeMsg) sizeMsg.textContent = "Selecione uma numeração para continuar.";
+    var guideEl = document.getElementById("pdp-guide");
+    if (guideEl) {
+      guideEl.innerHTML =
+        '<p class="pdp__guide-note">Guia demonstrativo — numeração aproximada (comprimento do pé).</p>' +
+        '<table class="pdp__guide-table">' +
+        '<thead><tr><th>Nº</th><th>Pé (cm)</th></tr></thead><tbody>' +
+        '<tr><td>35</td><td>22,7</td></tr>' +
+        '<tr><td>36</td><td>23,3</td></tr>' +
+        '<tr><td>37</td><td>24,0</td></tr>' +
+        '<tr><td>38</td><td>24,7</td></tr>' +
+        '<tr><td>39</td><td>25,3</td></tr>' +
+        '<tr><td>40</td><td>26,0</td></tr>' +
+        '<tr><td>41</td><td>26,7</td></tr>' +
+        '<tr><td>42</td><td>27,3</td></tr>' +
+        '<tr><td>43</td><td>28,0</td></tr>' +
+        '<tr><td>44</td><td>28,7</td></tr>' +
+        '</tbody></table>';
+    }
+  }
 
   layout.hidden = false;
 

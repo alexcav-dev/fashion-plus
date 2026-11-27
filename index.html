@@ -86,15 +86,15 @@
           <span>Feminino</span>
           <svg class="menu-nav__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
-        <a class="menu-nav__link" href="#masculino" data-scroll data-menu-link>
+        <a class="menu-nav__link" href="masculino.html" data-menu-link>
           <span>Masculino</span>
           <svg class="menu-nav__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
-        <a class="menu-nav__link" href="#calcados" data-scroll data-menu-link>
+        <a class="menu-nav__link" href="calcados.html" data-menu-link>
           <span>Calçados</span>
           <svg class="menu-nav__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
-        <a class="menu-nav__link" href="#acessorios" data-scroll data-menu-link>
+        <a class="menu-nav__link" href="acessorios.html" data-menu-link>
           <span>Acessórios</span>
           <svg class="menu-nav__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </a>
@@ -204,7 +204,7 @@
           <span class="cat-card__arrow" aria-hidden="true">&rarr;</span>
         </a>
 
-        <a class="cat-card" href="#masculino" data-scroll>
+        <a class="cat-card" href="masculino.html">
           <span class="cat-card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M8.5 4 5 6.6 3 9.1l2.4 1.9L7 9.7V20h10V9.7l1.6 1.3L21 9.1 19 6.6 15.5 4a3.5 3.5 0 0 1-7 0Z" />
@@ -214,7 +214,7 @@
           <span class="cat-card__arrow" aria-hidden="true">&rarr;</span>
         </a>
 
-        <a class="cat-card" href="#calcados" data-scroll>
+        <a class="cat-card" href="calcados.html">
           <span class="cat-card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 15h15.4a2.5 2.5 0 0 0 1.6-4.4L14 9l-2-2.5-2 .7.4 2L3 12.5Z" />
@@ -225,7 +225,7 @@
           <span class="cat-card__arrow" aria-hidden="true">&rarr;</span>
         </a>
 
-        <a class="cat-card" href="#acessorios" data-scroll>
+        <a class="cat-card" href="acessorios.html">
           <span class="cat-card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5.5 8h13l-1 11.2a1 1 0 0 1-1 .8H7.5a1 1 0 0 1-1-.8L5.5 8Z" />
@@ -239,10 +239,8 @@
     </nav>
 
     <!-- ============================== NOVIDADES ==============================
-         Vitrine comercial da homepage. Substitui o antigo placeholder "Feminino",
-         mantendo id="feminino" para preservar os atalhos já existentes (header e
-         faixa de categorias). Os cards são renderizados por js/novidades.js a
-         partir do catálogo demo em js/products.js. -->
+         Seleção formada por produtos marcados como novidade no catálogo central.
+         O id "feminino" é mantido para preservar os atalhos existentes. -->
     <section class="novidades" id="feminino" aria-labelledby="novidades-titulo">
       <div class="novidades__inner">
         <header class="novidades__head">
@@ -256,10 +254,8 @@
     </section>
 
     <!-- =========================== ESCOLHAS FASHION+ ===========================
-         Segunda vitrine da homepage: seleção com categorias misturadas (sem
-         agrupamento por gênero), no mesmo padrão de card da seção Novidades.
-         Cards renderizados por js/novidades.js a partir de js/products.js
-         (lista FASHION_PLUS_ESCOLHAS). -->
+         Curadoria de IDs do catálogo central, distribuída entre as categorias e
+         renderizada no mesmo padrão de card da seção Novidades. -->
     <section class="novidades novidades--alt" id="escolhas" aria-labelledby="escolhas-titulo">
       <div class="novidades__inner">
         <header class="novidades__head">
@@ -314,20 +310,20 @@
       <nav class="footer-col" aria-label="Institucional">
         <h3 class="footer-col__title">Institucional</h3>
         <ul class="footer-links">
-          <li><a class="footer-link" role="link">Sobre nós</a></li>
-          <li><a class="footer-link" role="link">Contato</a></li>
-          <li><a class="footer-link" role="link">Política de privacidade</a></li>
-          <li><a class="footer-link" role="link">Trocas e devoluções</a></li>
+          <li><a class="footer-link" href="pagina.html?p=sobre-nos">Sobre nós</a></li>
+          <li><a class="footer-link" href="pagina.html?p=contato">Contato</a></li>
+          <li><a class="footer-link" href="pagina.html?p=privacidade">Política de privacidade</a></li>
+          <li><a class="footer-link" href="pagina.html?p=trocas">Trocas e devoluções</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Ajuda">
         <h3 class="footer-col__title">Ajuda</h3>
         <ul class="footer-links">
-          <li><a class="footer-link" role="link">Dúvidas frequentes</a></li>
-          <li><a class="footer-link" role="link">Entrega</a></li>
-          <li><a class="footer-link" role="link">Formas de pagamento</a></li>
-          <li><a class="footer-link" role="link">Atendimento</a></li>
+          <li><a class="footer-link" href="pagina.html?p=duvidas">Dúvidas frequentes</a></li>
+          <li><a class="footer-link" href="pagina.html?p=entrega">Entrega</a></li>
+          <li><a class="footer-link" href="pagina.html?p=pagamento">Formas de pagamento</a></li>
+          <li><a class="footer-link" href="pagina.html?p=atendimento">Atendimento</a></li>
         </ul>
       </nav>
 
@@ -335,9 +331,9 @@
         <h3 class="footer-col__title">Categorias</h3>
         <ul class="footer-links">
           <li><a class="footer-link" role="link">Feminino</a></li>
-          <li><a class="footer-link" role="link">Masculino</a></li>
-          <li><a class="footer-link" role="link">Calçados</a></li>
-          <li><a class="footer-link" role="link">Acessórios</a></li>
+          <li><a class="footer-link" href="masculino.html">Masculino</a></li>
+          <li><a class="footer-link" href="calcados.html">Calçados</a></li>
+          <li><a class="footer-link" href="acessorios.html">Acessórios</a></li>
         </ul>
       </nav>
     </div>

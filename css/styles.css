@@ -20,6 +20,8 @@
   /* Layout */
   --header-h: 72px;
   --maxw: 1240px;
+  --wide-content-max: 1680px;
+  --wide-content-gutter: clamp(16px, 3vw, 48px);
   --radius: 999px;
   --shadow-soft: 0 10px 30px rgba(53, 17, 63, 0.12);
   --shadow-btn: 0 8px 20px rgba(245, 136, 112, 0.35);
@@ -712,9 +714,9 @@ body.menu-open { overflow: hidden; }
 }
 
 .novidades__inner {
-  max-width: var(--maxw);
+  max-width: var(--wide-content-max);
   margin: 0 auto;
-  padding: 0 clamp(16px, 4vw, 40px);
+  padding: 0 var(--wide-content-gutter);
 }
 
 .novidades__head {
@@ -763,7 +765,7 @@ body.menu-open { overflow: hidden; }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(16px, 2vw, 28px);
 }
 
@@ -838,15 +840,21 @@ body.menu-open { overflow: hidden; }
 }
 
 @media (max-width: 1024px) {
-  .product-grid { grid-template-columns: repeat(3, 1fr); }
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
   .product-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(12px, 3vw, 18px);
   }
   .product-card__name { font-size: 0.95rem; }
   .product-card__price { font-size: 1.05rem; }
+}
+
+/* Em telas largas, as vitrines aproveitam a largura extra sem alterar os cards. */
+@media (min-width: 1440px) {
+  .novidades .product-grid,
+  .category-page .catalog-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
 
 /* -------------------------------- Footer --------------------------------- */
@@ -981,9 +989,9 @@ body.menu-open { overflow: hidden; }
 /* Header é fixo/sobreposto: reserva o espaço do topo para o conteúdo. */
 .category-page { padding-top: var(--header-h); background-color: var(--off-white); }
 .category-page__inner {
-  max-width: var(--maxw);
+  max-width: var(--wide-content-max);
   margin: 0 auto;
-  padding: clamp(28px, 4vw, 52px) clamp(16px, 4vw, 40px) clamp(56px, 7vw, 96px);
+  padding: clamp(28px, 4vw, 52px) var(--wide-content-gutter) clamp(56px, 7vw, 96px);
 }
 
 /* Cabeçalho da categoria (sem Hero/banner) */
@@ -1617,3 +1625,79 @@ a.pdp__crumb:hover { color: var(--lilas); text-decoration: underline; }
 .pdp__thumbs[hidden],
 .search-bar__clear[hidden],
 .menu-search__clear[hidden] { display: none !important; }
+
+/* =============================================================================
+   Páginas institucionais e de ajuda (conteúdo demonstrativo)
+   ============================================================================= */
+.page { padding-top: var(--header-h); background: var(--off-white); }
+.page__inner {
+  max-width: 760px; margin: 0 auto;
+  padding: clamp(28px, 4vw, 56px) clamp(16px, 4vw, 32px) clamp(56px, 7vw, 96px);
+}
+.page__eyebrow {
+  display: flex; align-items: center; gap: 12px; margin: 0 0 10px;
+  font-size: 0.76rem; font-weight: 700; letter-spacing: 0.26em; text-transform: uppercase; color: var(--lilas);
+}
+.page__eyebrow::after { content: ""; width: 40px; height: 2px; background: var(--coral); }
+.page__title {
+  font-family: var(--font-display); font-size: clamp(2rem, 4.4vw, 3rem);
+  font-weight: 700; line-height: 1.08; color: var(--roxo-profundo); margin: 0 0 14px;
+}
+.page__lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: rgba(53, 17, 63, 0.72); margin: 0 0 clamp(24px, 3.5vw, 40px); }
+.page__body { display: flex; flex-direction: column; gap: clamp(22px, 3vw, 34px); }
+
+.page-section { }
+.page-section__title {
+  font-family: var(--font-display); font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  font-weight: 700; color: var(--roxo-profundo); margin: 0 0 12px;
+}
+.page-p { font-size: 1rem; line-height: 1.7; color: rgba(53, 17, 63, 0.82); margin: 0 0 12px; }
+.page-p:last-child { margin-bottom: 0; }
+
+.page-list { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 9px; }
+.page-list li { font-size: 1rem; line-height: 1.6; color: rgba(53, 17, 63, 0.82); padding-left: 4px; }
+.page-list li::marker { color: var(--lilas); font-weight: 700; }
+.page-list--ordered li::marker { color: var(--lilas); }
+
+.page-contact { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.page-contact__item {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px;
+  padding: 12px 0; border-bottom: 1px solid rgba(53, 17, 63, 0.09);
+}
+.page-contact__item:last-child { border-bottom: none; }
+.page-contact__label { min-width: 90px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--lilas); }
+.page-contact__value { font-size: 1rem; color: var(--roxo-profundo); font-weight: 600; }
+.page-contact__note { flex-basis: 100%; font-size: 0.86rem; color: rgba(53, 17, 63, 0.6); }
+
+/* FAQ (accordions) */
+.page-faq { border-top: 1px solid rgba(53, 17, 63, 0.1); }
+.page-acc { border-bottom: 1px solid rgba(53, 17, 63, 0.1); }
+.page-acc__trigger {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 18px 2px; border: none; background: transparent; cursor: pointer;
+  font-family: var(--font-sans); font-size: 1rem; font-weight: 600; color: var(--roxo-profundo); text-align: left;
+}
+.page-acc__icon { width: 18px; height: 18px; flex-shrink: 0; transition: transform 0.22s ease; color: rgba(53, 17, 63, 0.6); }
+.page-acc__trigger[aria-expanded="true"] .page-acc__icon { transform: rotate(180deg); }
+.page-acc__panel { padding: 0 2px 18px; }
+.page-acc__panel p { margin: 0; font-size: 0.98rem; line-height: 1.65; color: rgba(53, 17, 63, 0.78); }
+
+/* Aviso demonstrativo */
+.page-note {
+  margin: 0; padding: 16px 18px; border-radius: 14px;
+  background: var(--rosa-claro); color: rgba(53, 17, 63, 0.82);
+  font-size: 0.92rem; line-height: 1.6; border: 1px solid rgba(140, 69, 200, 0.16);
+}
+
+.page__back { display: inline-block; margin-top: clamp(28px, 4vw, 44px); color: var(--lilas); font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+.page__back:hover { text-decoration: underline; }
+
+.page__notfound { text-align: center; padding: clamp(40px, 8vw, 90px) 0; }
+.page__notfound-title { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--roxo-profundo); margin: 0 0 12px; }
+.page__notfound-text { font-size: 1rem; color: rgba(53, 17, 63, 0.7); margin: 0 0 24px; }
+.page__notfound-back { display: inline-block; text-decoration: none; padding: 13px 26px; }
+.page__article[hidden], .page__notfound[hidden] { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-acc__icon { transition: none; }
+}

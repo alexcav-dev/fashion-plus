@@ -250,6 +250,37 @@
   font-size: 0.86rem;
 }
 
+@media (min-width: 901px) {
+  .campaign-page__inner {
+    padding-top: clamp(18px, 2.2vw, 32px);
+  }
+
+  .campaign-opener {
+    align-items: center;
+    gap: clamp(24px, 3vw, 48px);
+    margin-bottom: clamp(18px, 2vw, 28px);
+  }
+
+  .campaign-opener__copy {
+    max-width: none;
+    padding: 0;
+  }
+
+  .campaign-opener__copy .category-head__eyebrow { margin-bottom: 14px; }
+
+  .campaign-opener__title {
+    max-width: 22ch;
+    margin-bottom: 14px;
+  }
+
+  .campaign-opener__description { line-height: 1.55; }
+
+  .campaign-note {
+    min-height: 196px;
+    padding: clamp(24px, 2.5vw, 36px);
+  }
+}
+
 @media (max-width: 900px) {
   .campaign-opener {
     grid-template-columns: minmax(0, 1fr);
